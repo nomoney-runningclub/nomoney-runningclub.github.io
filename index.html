@@ -583,6 +583,8 @@
   .topic-line{border-bottom:3px solid var(--line); background:var(--bg); padding:19px 20px 12px; text-align:center}
   .topic-line span{display:inline-block; position:relative; border:5px double var(--line); padding:7px 14px; font-family:"IBM Plex Mono",monospace; font-size:12px; font-weight:700; letter-spacing:.12em}
   .topic-line .topic-new{position:absolute; top:-14px; left:-6px; background:var(--ink); color:var(--bg); padding:1px 5px; font-size:8px; font-weight:700; letter-spacing:.14em}
+  .topic-box{animation:topicBlink 1.6s linear 1}
+  @keyframes topicBlink{0%,30%,60%,100%{opacity:1}15%,45%{opacity:0}}
   @media (max-width:480px){
     .brand .yen{font-size:24px}
     .brand .jp{font-size:17px}
@@ -623,7 +625,7 @@
     </div>
   </div>
 </header>
-<div class="topic-line"><span><span class="topic-new">NEW!</span>11.25 1ST TEAM ANNIVERSARY. ZINE "FREE" PAPER VOL.05 ISSUED.</span></div>
+<div class="topic-line"><span class="topic-box"><span class="topic-new">NEW!</span>11.25 1ST TEAM ANNIVERSARY.<br>ZINE "FREE" PAPER VOL.05 ISSUED.</span></div>
 
 <div class="hero" id="top">
   <div class="hero-photo">
