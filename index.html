@@ -371,6 +371,23 @@
   .gear-card h3{font-family:"Archivo",sans-serif; font-weight:900; font-size:22px; margin:4px 0 6px}
   .gear-card p{margin:0 0 18px; font-size:14px; color:var(--muted)}
   .gear-card .gear-img-note{font-size:12px; line-height:1.7; margin:0 0 16px}
+  .gear-card.gear-new{border:6px solid var(--line); background:var(--inv-bg); color:var(--inv-ink); padding:26px; box-shadow:0 0 0 4px var(--bg),0 0 0 7px var(--line); margin-bottom:20px}
+  .gear-new-label{display:inline-block; background:var(--inv-ink); color:var(--inv-bg); font-family:"IBM Plex Mono",monospace; font-weight:700; letter-spacing:.18em; font-size:15px; padding:8px 14px; margin-bottom:16px}
+  .gear-card.gear-new img{border:3px solid var(--inv-ink)}
+  .gear-card.gear-new .code{color:var(--inv-muted); font-size:13px}
+  .gear-card.gear-new h3{font-size:42px; line-height:1.05; text-transform:uppercase}
+  .gear-card.gear-new p{color:var(--inv-ink); font-size:18px; font-weight:700}
+  .gear-card.gear-new p.gear-caption-en{font-size:15px; font-weight:500; color:var(--inv-muted)}
+  .gear-archive-title{margin:44px 0 16px; font-family:"Archivo",sans-serif; font-weight:900; font-size:20px; letter-spacing:.12em}
+  .gear-archive-grid{display:grid; grid-template-columns:1fr 1fr; gap:16px}
+  .gear-archive-grid .gear-card{padding:14px}
+  .gear-archive-grid .gear-card h3{font-size:16px}
+  @media (max-width:640px){
+    .gear-card.gear-new h3{font-size:30px}
+    .gear-new-label{font-size:12px}
+    .gear-archive-grid{gap:10px}
+    .gear-archive-grid .gear-card h3{font-size:13px}
+  }
   .gear-foot{margin-top:auto; display:flex; align-items:center; gap:14px; flex-wrap:wrap}
   .gear-price{font-family:"Archivo",sans-serif; font-weight:900; font-size:24px}
   .gear-price small{font-family:"IBM Plex Mono",monospace; font-size:11px; font-weight:500; color:var(--muted)}
@@ -621,7 +638,7 @@
     </div>
   </div>
 </header>
-<div class="topic-line"><span class="topic-box"><span class="topic-new">NEW!</span>11.25 1ST TEAM ANNIVERSARY.<br>ZINE "FREE" PAPER VOL.05 ISSUED.</span></div>
+<div class="topic-line"><span class="topic-box"><span class="topic-new">NEW!</span>12.25 ZINE "FREE" PAPER VOL.06 ISSUED.<br>2027 TEAM WEAR "MR.MELANCHOLY" COMPLETED.<br><br>11.25 1ST TEAM ANNIVERSARY.<br>ZINE "FREE" PAPER VOL.05 ISSUED.</span></div>
 
 <div class="hero" id="top">
   <div class="hero-photo">
@@ -817,7 +834,18 @@ Bouger sans fin sur l'asphalte sombre, notre discipline ne demande aucun budget.
     <p style="max-width:720px; color:var(--muted); margin:0 0 26px">
       <span class="tx-jp">ここに並ぶのは、実際に作られたチームウェアの記録である。チームウェアもまた活動のアーカイブである。</span><span class="tx-en">What is lined up here is a record of team wear that was actually made. Team wear, too, is an archive of the activity.</span><span class="tx-vi">Những gì xếp ở đây là bản ghi về trang phục của đội đã thực sự được làm ra. Trang phục của đội cũng là một phần lưu trữ của hoạt động.</span><span class="tx-zh-hans">这里陈列的，是实际制作出来的队服记录。队服本身，也是活动的一份档案。</span><span class="tx-zh-hant">這裡陳列的，是實際製作出來的隊服記錄。隊服本身，也是活動的一份檔案。</span><span class="tx-ko">여기에 나열된 것은 실제로 만들어진 팀 웨어의 기록이다. 팀 웨어 역시 활동의 아카이브다.</span><span class="tx-id">Yang berjajar di sini adalah catatan pakaian tim yang benar-benar pernah dibuat. Pakaian tim juga arsip kegiatan.</span><span class="tx-de">Was hier steht, ist die Aufzeichnung von Teamkleidung, die tatsächlich hergestellt wurde. Auch Teamkleidung ist ein Archiv unserer Aktivitäten.</span><span class="tx-fr">Ce qui est aligné ici, c'est le compte rendu de tenues d'équipe qui ont vraiment été fabriquées. La tenue d'équipe, elle aussi, est une archive de l'activité.</span>
     </p>
-    <div class="gear-grid" style="grid-template-columns:1fr">
+    <article class="gear-card gear-new">
+      <div><span class="gear-new-label">NEW — 2027 TEAM WEAR</span></div>
+      <div class="gear-imgs">
+        <img src="assets/wear-2027-melancholy-mono.jpg" alt="2027年チームウェア MR.MELANCHOLY のモノクロ三面図：壁に掛けた白の長袖Tシャツ前面 RUNNING MR.MELANCHOLY.・背面 FREE TO SUFFER. と、着用した正面・背面" data-alt-jp="2027年チームウェア MR.MELANCHOLY のモノクロ三面図：壁に掛けた白の長袖Tシャツ前面 RUNNING MR.MELANCHOLY.・背面 FREE TO SUFFER. と、着用した正面・背面" data-alt-en="Monochrome three-panel view of the 2027 team wear MR.MELANCHOLY: a white long-sleeve T-shirt hung on a wall, RUNNING MR.MELANCHOLY. on the front and FREE TO SUFFER. on the back, plus front and back worn views" />
+      </div>
+      <div class="code">WEAR-03 // LONG SLEEVE TEE — WHITE</div>
+      <h3>2027 NEW TEAM WEAR<br>MR. MELANCHOLY L/S</h3>
+      <p>正面にはRUNNING MR.MELANCHOLY.（憂鬱は走る）、背中にはFREE TO SUFFER.（苦しむことも自由）。チームマインドを体現する2027のチームウェア。</p>
+      <p class="gear-caption-en">On the front, RUNNING MR.MELANCHOLY. On the back, FREE TO SUFFER. The 2027 team wear, embodying the team mind.</p>
+    </article>
+    <h3 class="gear-archive-title">PAST TEAM WEAR ARCHIVE</h3>
+    <div class="gear-archive-grid">
       <article class="gear-card">
         <div class="gear-imgs">
           <img src="assets/wear-tee-white.jpg" alt="打ちっぱなしのコンクリート壁に前後を並べて掛けた白のドライTシャツの写真：前面に JOGGING JUNKIE、背面に ANTI CLIMAX のプリント" data-alt-jp="打ちっぱなしのコンクリート壁に前後を並べて掛けた白のドライTシャツの写真：前面に JOGGING JUNKIE、背面に ANTI CLIMAX のプリント" data-alt-en="Photo of a white dry T-shirt hung front and back on a bare concrete wall: “JOGGING JUNKIE” on the front, “ANTI CLIMAX” on the back" data-alt-vi="Ảnh áo thun dry màu trắng treo trước-sau trên tường bê tông trần: mặt trước in “JOGGING JUNKIE”, mặt sau in “ANTI CLIMAX”" data-alt-zh-hans="挂在清水混凝土墙上的白色速干T恤前后照片：正面印有 JOGGING JUNKIE，背面印有 ANTI CLIMAX" data-alt-zh-hant="掛在清水混凝土牆上的白色速乾T恤前後照片：正面印有 JOGGING JUNKIE，背面印有 ANTI CLIMAX" data-alt-ko="노출 콘크리트 벽에 앞뒤로 걸린 흰색 드라이 티셔츠 사진: 앞면에 JOGGING JUNKIE, 뒷면에 ANTI CLIMAX 프린트" data-alt-id="Foto kaos dry putih yang digantung depan-belakang di dinding beton polos: di depan tertulis &quot;JOGGING JUNKIE&quot;, di belakang &quot;ANTI CLIMAX&quot;" data-alt-de="Foto eines weißen Dry-T-Shirts, das Vorder- und Rückseite nebeneinander an einer rohen Betonwand hängt: vorne „JOGGING JUNKIE“, hinten „ANTI CLIMAX“" data-alt-fr="Photo d'un t-shirt technique blanc, face et dos, accroché à un mur de béton brut : « JOGGING JUNKIE » devant, « ANTI CLIMAX » au dos" />
@@ -832,23 +860,8 @@ Bouger sans fin sur l'asphalte sombre, notre discipline ne demande aucun budget.
         </div>
         <div class="code">WEAR-02 // LONG SLEEVE TEE — BLACK</div>
         <h3>2026 OUR Team WEAR LSD ZOMBIE L/S</h3>
-        <p>
-          <span class="tx-jp">前面に「Long Slow Distance Zombie」、背面はただ一言「Goodbye」——置いていくのは、置いていかれる側への挨拶か。</span><span class="tx-en">"Long Slow Distance Zombie" on the front; on the back, a single word — "Goodbye" — a farewell, perhaps, to those left behind.</span><span class="tx-vi">Mặt trước là "Long Slow Distance Zombie", mặt sau chỉ vỏn vẹn một chữ "Goodbye" — lời chào gửi lại những người bị bỏ lại phía sau chăng.</span><span class="tx-zh-hans">正面是「Long Slow Distance Zombie」，背面只有一句话「Goodbye」——是留给被甩在身后之人的问候吗。</span><span class="tx-zh-hant">正面是「Long Slow Distance Zombie」，背面只有一句話「Goodbye」——是留給被甩在身後之人的問候嗎。</span><span class="tx-ko">앞면에는 "Long Slow Distance Zombie", 뒷면에는 단 한 마디 "Goodbye" — 남겨지는 이들에게 건네는 인사일까.</span><span class="tx-id">Di depan tertulis "Long Slow Distance Zombie", di belakang hanya satu kata — "Goodbye" — sapaan perpisahan, mungkin, untuk mereka yang tertinggal di belakang.</span><span class="tx-de">Vorne „Long Slow Distance Zombie“, hinten ein einziges Wort — „Goodbye“ — ein Abschiedsgruß, vielleicht, an die, die zurückbleiben.</span><span class="tx-fr">« Long Slow Distance Zombie » devant ; au dos, un seul mot — « Goodbye » — un adieu, peut-être, à ceux qu'on laisse derrière.</span>
-        </p>
       </article>
-
-      <!-- 当面非表示（ストック）：復帰時はこのコメントを外す
-      <article class="gear-card">
-        <div class="gear-imgs">
-          <img src="assets/wear-ls-melancholy-white.jpg" alt="打ちっぱなしのコンクリート壁に前後を並べて掛けた白の長袖Tシャツの写真：前面に RUNNING MR.MELANCHOLY.、背面に FREE TO SUFFER. のプリント" data-alt-jp="打ちっぱなしのコンクリート壁に前後を並べて掛けた白の長袖Tシャツの写真：前面に RUNNING MR.MELANCHOLY.、背面に FREE TO SUFFER. のプリント" data-alt-en="Photo of a white long-sleeve T-shirt hung front and back on a bare concrete wall: “RUNNING MR.MELANCHOLY.” on the front, “FREE TO SUFFER.” on the back" data-alt-vi="Ảnh áo thun dài tay màu trắng treo trước-sau trên tường bê tông trần: mặt trước in “RUNNING MR.MELANCHOLY.”, mặt sau in “FREE TO SUFFER.”" data-alt-zh-hans="挂在清水混凝土墙上的白色长袖T恤前后照片：正面印有 RUNNING MR.MELANCHOLY.，背面印有 FREE TO SUFFER." data-alt-zh-hant="掛在清水混凝土牆上的白色長袖T恤前後照片：正面印有 RUNNING MR.MELANCHOLY.，背面印有 FREE TO SUFFER." data-alt-ko="노출 콘크리트 벽에 앞뒤로 걸린 흰색 긴팔 티셔츠 사진: 앞면에 RUNNING MR.MELANCHOLY., 뒷면에 FREE TO SUFFER. 프린트" data-alt-id="Foto kaos lengan panjang putih yang digantung depan-belakang di dinding beton polos: di depan tertulis &quot;RUNNING MR.MELANCHOLY.&quot;, di belakang &quot;FREE TO SUFFER.&quot;" data-alt-de="Foto eines weißen Langarm-T-Shirts, das Vorder- und Rückseite nebeneinander an einer rohen Betonwand hängt: vorne „RUNNING MR.MELANCHOLY.“, hinten „FREE TO SUFFER.“" data-alt-fr="Photo d'un t-shirt blanc à manches longues, face et dos, accroché à un mur de béton brut : « RUNNING MR.MELANCHOLY. » devant, « FREE TO SUFFER. » au dos" />
-        </div>
-        <div class="code">WEAR-03 // LONG SLEEVE TEE — WHITE</div>
-        <h3>MR. MELANCHOLY L/S</h3>
-        <p>
-          <span class="tx-jp">2027年のチームウェア。白の長袖（ポリエステル）に、黒の文字。前面に『RUNNING MR.MELANCHOLY.』、背面に『FREE TO SUFFER.』。憂いを抱えたまま走る者へ。苦しむことは自由で、金もかからない。</span><span class="tx-en">The 2027 team wear. A white polyester long sleeve, black lettering. 'RUNNING MR.MELANCHOLY.' on the front, 'FREE TO SUFFER.' on the back. For those who run with their melancholy. Suffering is free — and costs nothing.</span><span class="tx-vi">Trang phục đội năm 2027. Áo tay dài màu trắng bằng polyester, chữ đen. Mặt trước là "RUNNING MR.MELANCHOLY.", mặt sau là "FREE TO SUFFER.". Dành cho những người chạy trong khi mang theo nỗi u sầu. Khổ đau là tự do — và chẳng tốn đồng nào.</span><span class="tx-zh-hans">2027年的队服。白色长袖（聚酯纤维），黑色文字。正面是「RUNNING MR.MELANCHOLY.」，背面是「FREE TO SUFFER.」。献给那些怀着忧郁奔跑的人。受苦是自由的——也不花一分钱。</span><span class="tx-zh-hant">2027年的隊服。白色長袖（聚酯纖維），黑色文字。正面是「RUNNING MR.MELANCHOLY.」，背面是「FREE TO SUFFER.」。獻給那些懷著憂鬱奔跑的人。受苦是自由的——也不花一分錢。</span><span class="tx-ko">2027년의 팀 웨어. 흰색 폴리에스터 긴팔에 검은색 글자. 앞면에는 "RUNNING MR.MELANCHOLY.", 뒷면에는 "FREE TO SUFFER.". 우울을 안은 채 달리는 이들에게. 고통받는 것은 자유이며 — 돈도 들지 않는다.</span><span class="tx-id">Pakaian tim tahun 2027. Lengan panjang putih berbahan poliester, huruf hitam. Di depan tertulis "RUNNING MR.MELANCHOLY.", di belakang "FREE TO SUFFER.". Untuk mereka yang berlari sambil memikul kesedihan. Menderita itu bebas — dan tidak membutuhkan biaya.</span><span class="tx-de">Die Teamkleidung für 2027. Ein weißes Langarmshirt aus Polyester, schwarze Schrift. Vorne „RUNNING MR.MELANCHOLY.“, hinten „FREE TO SUFFER.“. Für alle, die mit ihrer Melancholie laufen. Leiden ist frei — und kostet nichts.</span><span class="tx-fr">La tenue d'équipe 2027. Un manches longues blanc en polyester, des lettres noires. « RUNNING MR.MELANCHOLY. » devant, « FREE TO SUFFER. » au dos. Pour celles et ceux qui courent avec leur mélancolie. Souffrir est libre — et ne coûte rien.</span>
-        </p>
-      </article>
-      -->
+    </div>
 
       <!-- 当面非表示（ストック）：追加時はこのコメントを外す
       <article class="gear-card">
@@ -865,7 +878,6 @@ Bouger sans fin sur l'asphalte sombre, notre discipline ne demande aucun budget.
       </article>
       -->
 
-    </div>
   </section>
 
   <!-- ============ 04 CONTACT / JOIN ============ -->
@@ -931,6 +943,13 @@ Bouger sans fin sur l'asphalte sombre, notre discipline ne demande aucun budget.
         </a>
         <figcaption>Vol.005 — Autumn</figcaption>
         <p class="mag-lang"><a href="magazine/FREE-PAPER-vol005book.pdf" target="_blank" rel="noopener">JP</a> ｜ <a href="magazine/FREE-PAPER-vol005book-en.pdf" target="_blank" rel="noopener">ENG</a> ｜ <a href="magazine/FREE-PAPER-vol005book-de.pdf" target="_blank" rel="noopener">DE</a> ｜ <a href="magazine/FREE-PAPER-vol005book-fr.pdf" target="_blank" rel="noopener">FR</a> ｜ <a href="magazine/FREE-PAPER-vol005book-id.pdf" target="_blank" rel="noopener">ID</a> ｜ <a href="magazine/FREE-PAPER-vol005book-ko.pdf" target="_blank" rel="noopener">한국어</a> ｜ <a href="magazine/FREE-PAPER-vol005book-vi.pdf" target="_blank" rel="noopener">VI</a> ｜ <a href="magazine/FREE-PAPER-vol005book-zh-cn.pdf" target="_blank" rel="noopener">简体</a> ｜ <a href="magazine/FREE-PAPER-vol005book-zh-tw.pdf" target="_blank" rel="noopener">繁體</a></p>
+      </figure>
+      <figure class="mag-item">
+        <a href="magazine/FREE-PAPER-vol006book.pdf" target="_blank" rel="noopener">
+          <img src="assets/magazine/vol006-cover.jpg" alt="&quot;FREE&quot; PAPER Vol.006 の表紙 — 冬・夜明け前、夜の街の光" data-alt-jp="&amp;quot;FREE&amp;quot; PAPER Vol.006 の表紙 — 冬・夜明け前、夜の街の光" data-alt-en="Cover of “FREE” PAPER Vol.006 — winter, before dawn, lights of the night city" data-alt-vi="Bìa “FREE” PAPER Vol.006 — mùa đông, trước bình minh, ánh đèn thành phố về đêm" data-alt-zh-hans="《“FREE” PAPER》Vol.006 封面 — 冬季·黎明前，夜晚城市的灯光" data-alt-zh-hant="《“FREE” PAPER》Vol.006 封面 — 冬季·黎明前，夜晚城市的燈光" data-alt-ko="“FREE” PAPER Vol.006 표지 — 겨울·새벽 전, 밤 도시의 불빛" data-alt-id="Sampul &quot;FREE&quot; PAPER Vol.006 — musim dingin, sebelum fajar, lampu kota di malam hari" data-alt-de="Cover von „FREE“ PAPER Vol.006 — Winter, vor der Morgendämmerung, Lichter der nächtlichen Stadt" data-alt-fr="Couverture de « &quot;FREE&quot; PAPER » Vol.006 — l'hiver, avant l'aube, les lumières de la ville la nuit" loading="lazy" />
+        </a>
+        <figcaption>Vol.006 — WINTER</figcaption>
+        <p class="mag-lang"><a href="magazine/FREE-PAPER-vol006book.pdf" target="_blank" rel="noopener">JP</a> ｜ <a href="magazine/FREE-PAPER-vol006book-en.pdf" target="_blank" rel="noopener">ENG</a> ｜ <a href="magazine/FREE-PAPER-vol006book-de.pdf" target="_blank" rel="noopener">DE</a> ｜ <a href="magazine/FREE-PAPER-vol006book-fr.pdf" target="_blank" rel="noopener">FR</a> ｜ <a href="magazine/FREE-PAPER-vol006book-id.pdf" target="_blank" rel="noopener">ID</a> ｜ <a href="magazine/FREE-PAPER-vol006book-ko.pdf" target="_blank" rel="noopener">한국어</a> ｜ <a href="magazine/FREE-PAPER-vol006book-vi.pdf" target="_blank" rel="noopener">VI</a> ｜ <a href="magazine/FREE-PAPER-vol006book-zh-cn.pdf" target="_blank" rel="noopener">简体</a> ｜ <a href="magazine/FREE-PAPER-vol006book-zh-tw.pdf" target="_blank" rel="noopener">繁體</a></p>
       </figure>
     </div>
     <p class="mag-note"><span class="tx-jp">本サイトおよび『"FREE" PAPER』の日付は、創刊を2025年11月に置く編集上の紀年による。記録の内容は、各号・各記事の制作時点のものである。</span><span class="tx-en">Dates on this site and in "FREE" PAPER follow an editorial calendar that places the founding in November 2025. Each record reflects the time of its making.</span><span class="tx-vi">Ngày tháng trên trang này và trong "FREE" PAPER theo niên biểu biên tập đặt ngày thành lập vào tháng 11 năm 2025. Nội dung mỗi bản ghi phản ánh thời điểm nó được tạo ra.</span><span class="tx-zh-hans">本站及《"FREE" PAPER》的日期，采用将创刊置于2025年11月的编辑纪年。记录内容以各期、各篇文章制作当时为准。</span><span class="tx-zh-hant">本站及《"FREE" PAPER》的日期，採用將創刊置於2025年11月的編輯紀年。記錄內容以各期、各篇文章製作當時為準。</span><span class="tx-ko">이 사이트와 "FREE" PAPER의 날짜는 창간을 2025년 11월로 두는 편집상의 기년에 따른 것이다. 기록의 내용은 각 호·각 기사의 제작 시점의 것이다.</span><span class="tx-id">Tanggal di situs ini dan di "FREE" PAPER mengikuti kalender editorial yang menempatkan pendirian pada November 2025. Setiap catatan mencerminkan waktu pembuatannya.</span><span class="tx-de">Die Daten auf dieser Website und in „FREE“ PAPER folgen einem redaktionellen Kalender, der die Gründung auf November 2025 legt. Jeder Eintrag spiegelt den Zeitpunkt seiner Entstehung wider.</span><span class="tx-fr">Les dates de ce site et de « "FREE" PAPER » suivent un calendrier éditorial qui place la fondation en novembre 2025. Chaque compte rendu reflète le moment où il a été fait.</span></p>
